@@ -40,8 +40,13 @@ Saya Muhamad Raditya Novandrian dengan NIM 2508283 mengerjakan TP-9 dalam mata k
   - `tambah()`, `ubah()`, & `hapus()`: Meneruskan perintah perubahan data ke Model.
 
 ## Penjelasan Alur Program
-
 - **Routing & Navigasi Tab (`index.php`):** Website dimulai dari `index.php` yang membaca parameter `tab` (`$_POST['tab'] ?? $_GET['tab'] ?? 'kandidat'`) untuk menentukan modul aktif `kandidat` atau `lowongan`, parameter `screen` (`list`, `add`, `edit`) untuk menampilkan halaman via `GET`, serta `action` (`tambah`, `ubah`, `hapus`) untuk memproses perubahan data via `POST`. 
 - **Input:** Seluruh query CRUD menggunakan Prepared Statements. Input form dikonversi tipenya `(int)` untuk data bertipe angka, sementara output HTML disaring dengan `htmlspecialchars()`.
 - **UI:** Tampilan berupa tabel `kandidat` dan `lowongan`. Pengguna dapat berpindah tab dengan memilih tab diatas judul tabel serta disetiap tab, pengguna dapat `edit`, `create`, dan `update` data tersebut.
+
 ## Dokumentasi (Video)
+
+https://github.com/user-attachments/assets/36ea2782-4ff6-4b41-b26b-27779b7cab01
+
+
+
